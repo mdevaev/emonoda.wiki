@@ -14,8 +14,8 @@ rtfetch - утилита для автоматического обновлен�
 [rutracker]
 login=xxx
 passwd=secretxxx
-[nnm-club]
 
+[nnm-club]
 login=yyy
 passwd=secretyyy
 ```
