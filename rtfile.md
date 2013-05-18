@@ -31,7 +31,7 @@ Provides:     archlinux-2013.05.01-dual.iso
 
 Сделать magnet-ссылку с дополнительными полями:
 ```
-rtfile --make-magnet --magnet-fields dn tr -- archlinux-2013.05.01-dual.iso.torrent 
+$ rtfile --make-magnet --magnet-fields dn tr -- archlinux-2013.05.01-dual.iso.torrent 
 magnet:?dn=archlinux-2013.05.01-dual.iso&tr=http%3A%2F%2Ftracker.archlinux.org%3A6969%2Fannounce&xt=urn%3Abtih%3AYM2NJPAEQZUS7STYYZRQCWDESUFCYIPQ
 ````
 
