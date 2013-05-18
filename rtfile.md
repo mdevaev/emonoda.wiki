@@ -9,6 +9,11 @@ rtfile - команда для извлечения метаданных из т
 | `--comment` | - | Отключено | Вывести только комментарий. Если такого поля в торренте нет, будет выведена пустая строка. |
 | `--size` | - | Отключено | Показать размер файлов в байтах. |
 | `--size-pretty | - | Отключено | Показать размер файлов в килобайтах или больших единицах измерения. |
+| `--announce` | - | Отключено | Показать трекер. |
+| `--announce-list` | - | Отключено | Показать список дополнительных трекеров, разделенный пробелами. Это поле опционально. |
+| `--creation-date` | - | Отключено | Если есть, показать время создания торрент-файла в формате unixtime. |
+| `--creation-date-pretty` | - | Отключено | То же самое, что и `--creation-date`, только в читаемом формате. |
+| `--created-by` | - | Отключено | Вывести имя и версию программы, в которой был создан торрент (опционально). |
 | `--provides | - | Отключено | Показать список файлов в торренте. |
 | `--client-path` | - | Отключено | Работает совместо с опцией `--client`. Выводит путь к торренту, если он скачан указанным клиентом. |
 | `--make-magnet` | - | Отключено | Сделать из торрента magnet-ссылку. |
@@ -21,12 +26,16 @@ rtfile - команда для извлечения метаданных из т
 Просмотреть данные о торренте:
 ```
 $ rtfile archlinux-2013.05.01-dual.iso.torrent 
-Torrent:      archlinux-2013.05.01-dual.iso.torrent
-Name:         archlinux-2013.05.01-dual.iso
-Hash:         c334d4bc0486692fca78c663015864950a2c21f0
-Comment:      Arch Linux 2013.05.01 (www.archlinux.org)
-Size:         509.0 Mb
-Provides:     archlinux-2013.05.01-dual.iso
+Torrent:        archlinux-2013.05.01-dual.iso.torrent
+Name:           archlinux-2013.05.01-dual.iso
+Hash:           c334d4bc0486692fca78c663015864950a2c21f0
+Size:           509.0 Mb
+Announce:       http://tracker.archlinux.org:6969/announce
+Announce list:  
+Creation date:  2013-05-01 07:14:23
+Created by:     mktorrent 1.0
+Comment:        Arch Linux 2013.05.01 (www.archlinux.org)
+Provides:       archlinux-2013.05.01-dual.iso
 ```
 
 Сделать magnet-ссылку с дополнительными полями:
