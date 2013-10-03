@@ -14,6 +14,8 @@ rtfile - команда для извлечения метаданных из т
 | `--creation-date` | | | Если есть, показать время создания торрент-файла в формате unixtime. |
 | `--creation-date-pretty` | | | То же самое, что и `--creation-date`, только в читаемом формате. |
 | `--created-by` | | | Вывести имя и версию программы, в которой был создан торрент (опционально). |
+| `--is-private` | | | Вывести `1`, если для торрента запрещен DHT, в противном случае - `0`. |
+| `--is-private-pretty` | | | Вывести `yes`, если для торрента запрещен DHT, в противном случае - `no`. |
 | `--provides` | | | Показать список файлов в торренте. |
 | `--client-path` | | | Работает совместо с опцией `--client`. Выводит путь к торренту, если он скачан указанным клиентом. |
 | `--make-magnet` | | | Сделать из торрента magnet-ссылку. |
@@ -23,19 +25,32 @@ rtfile - команда для извлечения метаданных из т
 | `--client-url` | `<url>` | Зависит от плагина | В сочетании `--client`, использует указанный урл для соединения с RPC клиента. Для rTorrent урл по-умолчанию - `http://localhost/RPC2`. |
 
 ### Примеры использования ###
-Просмотреть данные о торренте:
+Просмотреть все данные о торренте:
 ```
-$ rtfile archlinux-2013.05.01-dual.iso.torrent 
-Torrent:        archlinux-2013.05.01-dual.iso.torrent
-Name:           archlinux-2013.05.01-dual.iso
-Hash:           c334d4bc0486692fca78c663015864950a2c21f0
-Size:           509.0 Mb
+$ rtfile archlinux-2013.10.01-dual.iso.torrent
+Path:           archlinux-2013.10.01-dual.iso.torrent
+Name:           archlinux-2013.10.01-dual.iso
+Hash:           4343552155062db9a7a05a10904f5c68f98b1216
+Size:           529.0 MB
 Announce:       http://tracker.archlinux.org:6969/announce
 Announce list:  
-Creation date:  2013-05-01 07:14:23
+Creation date:  2013-10-01 04:07:29
 Created by:     mktorrent 1.0
-Comment:        Arch Linux 2013.05.01 (www.archlinux.org)
-Provides:       archlinux-2013.05.01-dual.iso
+Private:        no
+Comment:        Arch Linux 2013.10.01 (www.archlinux.org)
+Provides:       archlinux-2013.10.01-dual.iso
+```
+
+Только выбранные поля для нескольких торрентов:
+```
+$ rtfile torrents/archlinux-2013.0* --name --hash --comment
+name: archlinux-2013.05.01-dual.iso
+hash: c334d4bc0486692fca78c663015864950a2c21f0
+comment: Arch Linux 2013.05.01 (www.archlinux.org)
+
+name: archlinux-2013.09.01-dual.iso
+hash: 311c45eecc10639954d80f666c7404309b962a92
+comment: Arch Linux 2013.09.01 (www.archlinux.org)
 ```
 
 Сделать magnet-ссылку с дополнительными полями:
