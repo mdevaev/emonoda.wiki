@@ -2,15 +2,15 @@
 rtfetch - утилита для автоматического обновления торрентов с их трекеров. Она умеет выводить список обновленных файлов и самостоятельно поддерживать список раздач в клиенте в актуальном состоянии.
 
 ### Модули-фетчеры ###
-| Модуль | Кто поддерживает | Описание |
-|:------:|:----------------:|----------|
-| `rutracker` | [mdevaev](https://github.com/mdevaev) | http://rutracker.org, иногда может просить капчу. |
-| `nnm-club` | [mdevaev](https://github.com/mdevaev) | http://nnm-club.ru |
-| `pravtor` | [vitlav](https://github.com/vitlav) | http://pravtor.ru |
+| Модуль | Кто поддерживает | URL | Примечания |
+|:------:|:----------------:|:---:|----------|
+| `rutracker` | [mdevaev](https://github.com/mdevaev) | http://rutracker.org | Иногда может просить капчу. |
+| `nnm-club` | [mdevaev](https://github.com/mdevaev) | http://nnm-club.ru | |
+| `pravtor` | [vitlav](https://github.com/vitlav) | http://pravtor.ru | |
 
 ### Модули-клиенты ###
-| Модуль | Кто поддерживает | Описание |
-|:------:|:----------------:|----------|
+| Модуль | Кто поддерживает | URL |
+|:------:|:----------------:|:---:|
 | `rtorrent` | [mdevaev](https://github.com/mdevaev) | http://libtorrent.rakshasa.no |
 
 ### Принцип работы ###
