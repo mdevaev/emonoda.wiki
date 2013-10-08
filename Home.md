@@ -10,4 +10,4 @@
 * http://scratchpad.wikia.com/wiki/RTorrentCommands
 
 #### Надстройки над rTorrent ####
-* https://code.google.com/p/pyroscope/
+* https://code.google.com/p/pyroscope
