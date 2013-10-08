@@ -8,3 +8,6 @@
 * http://libtorrent.rakshasa.no/wiki/RTorrentXMLRPCGuide
 * https://code.google.com/p/gi-torrent/wiki/rTorrent_XMLRPC_reference
 * http://scratchpad.wikia.com/wiki/RTorrentCommands
+
+#### Надстройки над rTorrent ####
+* https://code.google.com/p/pyroscope/
