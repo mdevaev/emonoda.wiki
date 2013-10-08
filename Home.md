@@ -1,3 +1,10 @@
 ### Команды ###
 * Обновление торрентов: [rtfetch](rtfetch);
 * Просмотр информации о торренте: [rtfile](rtfile).
+
+### Ресурсы ###
+#### Описание API rTorrent ####
+К сожалению, ни одно из найденных мной описаний не является полным, а о деталях функциональности иногда можно узнать только из исходников [rtorrent/libtorrent](http://libtorrent.rakshasa.no/). Тем не менее, мне эти ссылки очень помогли:
+* http://libtorrent.rakshasa.no/wiki/RTorrentXMLRPCGuide
+* https://code.google.com/p/gi-torrent/wiki/rTorrent_XMLRPC_reference
+* http://scratchpad.wikia.com/wiki/RTorrentCommands
