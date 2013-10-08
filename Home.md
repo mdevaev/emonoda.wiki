@@ -1,7 +1,8 @@
 ### Команды ###
 * Обновление торрентов: [rtfetch](wiki/rtfetch);
 * Просмотр информации о торренте: [rtfile](wiki/rtfile);
-* Сравнение двух торрентов: [rtdiff](wiki/rtdiff).
+* Сравнение двух торрентов: [rtdiff](wiki/rtdiff);
+* Управление трекерами в rTorrent: [rthook-manage-trackers](wiki/rthook-manage-trackers).
 
 ### Ресурсы ###
 #### Спецификации торрентов ####
