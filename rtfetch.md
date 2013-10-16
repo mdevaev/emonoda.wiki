@@ -4,10 +4,10 @@
 ### Модули-фетчеры ###
 | Модуль | Кто поддерживает | Анонимный | URL | Примечания |
 |:------:|:----------------:|:---------:|-----|----------|
-| `rutracker` | @mdevaev | | http://rutracker.org | Иногда может просить капчу. |
-| `nnm-club` | @mdevaev | | http://nnm-club.ru | |
-| `everypony` | @mdevaev | Да | http://tabun.everypony.ru/blog/torrents | |
-| `pravtor` | @vitlav | | http://pravtor.ru | |
+| `rutracker` | [mdevaev](https://github.com/mdevaev) | | http://rutracker.org | Иногда может просить капчу. |
+| `nnm-club` | [mdevaev](https://github.com/mdevaev) | | http://nnm-club.ru | |
+| `everypony` | [mdevaev](https://github.com/mdevaev) | Да | http://tabun.everypony.ru/blog/torrents | |
+| `pravtor` | [vitlav](https://github.com/vitlav) | | http://pravtor.ru | |
 
 ### Модули-клиенты ###
 | Модуль | Кто поддерживает | URL | Примечания |
