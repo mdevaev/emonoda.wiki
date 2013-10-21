@@ -117,7 +117,7 @@ proxy-url=socks5://localhost
 | `--save-customs` | - | [API rTorrent](https://code.google.com/p/gi-torrent/wiki/rTorrent_XMLRPC_reference) имеет методы под названием `d.get_customN/d.set_customN`, где N - число от 1 до 5. В зависимости от интерфейса, эти значения могут использоваться для хранения специфичной информации о торренте. Так, ruTorrent помещает в поле `1` метку раздачи. В опции вы можете перечислить список ключей, которые нужно сохранить при обновлении торрента. По-умолчанию не сохраняется ничего, для сохранения доступны следующие ключи: `1`, `2`, `3`, `4` и `5`. |
 
 #### Transmission ####
-Для работы с клиентом требуется библиотека [tranmsmissionrpc](https://bitbucket.org/blueluna/transmissionrpc) версии 0.11 или выше.
+Для работы с клиентом требуется библиотека [transmissionrpc](https://bitbucket.org/blueluna/transmissionrpc) версии 0.11 или выше.
 
 | Опция | Дефолт | Назначение |
 |:-----:|:------:|------------|
