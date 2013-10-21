@@ -13,6 +13,7 @@
 | Модуль | Кто поддерживает | URL | Примечания |
 |:------:|:----------------:|-----|------------|
 | `rtorrent` | [mdevaev](https://github.com/mdevaev) | http://libtorrent.rakshasa.no | |
+| `transmission` | [mdevaev](https://github.com/mdevaev) | http://www.transmissionbt.com | Для работы нужен модуль [transmissionrpc](https://bitbucket.org/blueluna/transmissionrpc) версии 0.11 или выше. |
 
 ### Принцип работы ###
 В специальном ini-файле указывается список трекеров (плагинов) и регистрационные данные к ним. Если конфигурация для какого-то плагина не задана, он не используется. Конфигурационный файл имеет следующий формат:
