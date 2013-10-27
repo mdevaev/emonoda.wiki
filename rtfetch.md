@@ -13,7 +13,7 @@
 | Модуль | Кто поддерживает | URL | Примечания |
 |:------:|:----------------:|-----|------------|
 | `rtorrent` | [mdevaev](https://github.com/mdevaev) | http://libtorrent.rakshasa.no | |
-| `transmission` | [mdevaev](https://github.com/mdevaev) | http://www.transmissionbt.com | Для работы нужен модуль [transmissionrpc](https://bitbucket.org/blueluna/transmissionrpc) версии 0.11 или выше. |
+| `transmission` | [mdevaev](https://github.com/mdevaev) | http://www.transmissionbt.com | Для работы нужен модуль [transmissionrpc](https://bitbucket.org/blueluna/transmissionrpc) версии 0.11 или выше. Нет поддержки сохранения кастомных полей (по причине их отсутствия в самом transmission). |
 | `ktorrent` | [mdevaev](https://github.com/mdevaev) | http://ktorrent.org | **НЕ РАБОТАЕТ**. Я не нашел, как указать в DBus-API, куда следует грузить данные торрента. Без этого ничего сделать нельзя. Если кто-то можешь помочь, предлагаю посмотреть в ветку [ktorrent-plugin](https://github.com/mdevaev/rtfetch/blob/ktorrent-plugin/rtlib/clients/ktorrent.py). |
 
 ### Принцип работы ###
