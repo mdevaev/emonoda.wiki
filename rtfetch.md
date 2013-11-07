@@ -2,19 +2,20 @@
 **rtfetch** - утилита для автоматического обновления торрентов с их трекеров. Она умеет выводить список обновленных файлов и самостоятельно поддерживать список раздач в клиенте в актуальном состоянии.
 
 ### Модули-фетчеры ###
-| Модуль | Кто поддерживает | Анонимный | URL | Примечания |
-|:------:|:----------------:|:---------:|-----|----------|
-| `rutracker` | [mdevaev](https://github.com/mdevaev) | | http://rutracker.org | Иногда может просить капчу. |
-| `nnm-club` | [mdevaev](https://github.com/mdevaev) | | http://nnm-club.ru | |
-| `everypony` | [mdevaev](https://github.com/mdevaev) | Да | http://tabun.everypony.ru/blog/torrents | |
-| `pravtor` | [vitlav](https://github.com/vitlav) | | http://pravtor.ru | |
+| Модуль | Анонимный | URL | Примечания |
+|:------:|---------:|-----|----------|
+| `rutracker` | | http://rutracker.org | Иногда может просить капчу. |
+| `nnm-club` | | http://nnm-club.ru | |
+| `everypony` | Да | http://tabun.everypony.ru/blog/torrents | |
+| `rutor` | Да | http://rutor.org | Некоторые торренты не имеют валидного комментария и не могут быть обновлены автоматически. |
+| `pravtor` | | http://pravtor.ru | |
 
 ### Модули-клиенты ###
-| Модуль | Кто поддерживает | URL | Примечания |
-|:------:|:----------------:|-----|------------|
-| `rtorrent` | [mdevaev](https://github.com/mdevaev) | http://libtorrent.rakshasa.no | |
-| `transmission` | [mdevaev](https://github.com/mdevaev) | http://www.transmissionbt.com | Для работы нужен модуль [transmissionrpc](https://bitbucket.org/blueluna/transmissionrpc) версии 0.11 или выше. Нет поддержки сохранения кастомных полей (по причине их отсутствия в самом transmission). |
-| `ktorrent` | [mdevaev](https://github.com/mdevaev) | http://ktorrent.org | Для работы нужен питоновый модуль `dbus`. Нет поддержки кастомных полей. |
+| Модуль | URL | Примечания |
+|:------:|-----|------------|
+| `rtorrent` | http://libtorrent.rakshasa.no | |
+| `transmission` | http://www.transmissionbt.com | Для работы нужен модуль [transmissionrpc](https://bitbucket.org/blueluna/transmissionrpc) версии 0.11 или выше. Нет поддержки сохранения кастомных полей (по причине их отсутствия в самом transmission). |
+| `ktorrent` | http://ktorrent.org | Для работы нужен питоновый модуль `dbus`. Нет поддержки кастомных полей. |
 
 ### Принцип работы ###
 В специальном ini-файле указывается список трекеров (плагинов) и регистрационные данные к ним. Если конфигурация для какого-то плагина не задана, он не используется. Конфигурационный файл имеет следующий формат:
