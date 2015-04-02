@@ -1,6 +1,6 @@
 ### Описание ###
 **emdiff** - команда для сравнения содержимого двух торрентов по спискам предоставляемых ими файлов. Выводит список затронутых изменениями файлов во втором торренте по сравнению с первым. Сравнение файлов происходит поименно. Например:
-```
+```bash
 $ emdiff t1.torrent t2.torrent
  + directory/file1
  - directory/file2
@@ -27,19 +27,19 @@ $ emdiff t1.torrent t2.torrent
 
 ### Примеры использования ###
 Чем различаются два файла в бекапах [emfetch](emfetch)?
-```
+```bash
 $ emdiff backup/attack_on_titan.torrent.1380475600.bak backup/attack_on_titan.torrent.1380873522.bak
  + Shingeki no Kyojin [KANSAI]/[KANSAI] Shingeki no Kyojin - 25 1280x720.mp4
 ```
-Чем различается старый бекап с торрентом, загруженным в клиент?
-```
+Чем отличается старый бекап от торрента, загруженного в клиенте?
+```bash
 $ emdiff backup/attack_on_titan.torrent.1380475600.bak 8237951c7e1abdfbbefce7e7996ed792d8bf2c5d 
  + Shingeki no Kyojin [KANSAI]/[KANSAI] Shingeki no Kyojin - 25 1280x720.mp4
  ~ Shingeki no Kyojin [KANSAI]/[KANSAI] Shingeki no Kyojin - 23 1280x720.mp4
  ~ Shingeki no Kyojin [KANSAI]/[KANSAI] Shingeki no Kyojin - 24 1280x720.mp4
 ```
 Если вместо любого из двух файлов указан хеш раздачи, то `emdiff` попытается вытащить список файлов этой раздачи из клиента. А указав два хеша, можно сравнить две раздачи, зарегистрированные в клиенте. Для использования этой возможности вы должны сконфигурировать клиент в `~/.config/emonoda.yaml`:
-```
+```yaml
 core:
     client: rtorrent
 ```
