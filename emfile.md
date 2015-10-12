@@ -101,7 +101,7 @@ c334d4bc0486692fca78c663015864950a2c21f0
 
 Сделать magnet-ссылки с дополнительными полями:
 ```
-$ emfile --make-magnet --magnet-fields dn tr -- torrents/archlinux-2013.0*
+$ emfile --make-magnet --magnet-fields name trackers -- torrents/archlinux-2013.0*
 make-magnet: magnet:?dn=archlinux-2013.05.01-dual.iso&tr=http%3A%2F%2Ftracker.archlinux.org%3A6969%2Fannounce&xt=urn%3Abtih%3AYM2NJPAEQZUS7STYYZRQCWDESUFCYIPQ
 
 make-magnet: magnet:?dn=archlinux-2013.09.01-dual.iso&tr=http%3A%2F%2Ftracker.archlinux.org%3A6969%2Fannounce&xt=urn%3Abtih%3AGEOEL3WMCBRZSVGYB5TGY5AEGCNZMKUS
