@@ -1,7 +1,6 @@
-# Draft reference for XMLRPC commands for rTorrent
-
 ### Introduction
-I grab this document from [gi-torrent wiki](https://code.google.com/p/gi-torrent).  
+Draft reference for XML-RPC commands for rTorrent.  
+I grabbed this document from [gi-torrent wiki](https://code.google.com/p/gi-torrent).  
 Copyright (c) Hans.Hasert@gmail.com
 
 ### Details
@@ -20,19 +19,19 @@ Given the name of a method, return a help string.
 
 **system.multicall**
 
-Process an array of calls, and return an array of results.  Calls should be structs of the form {'methodName': string, 'params': array}. Each result will either be a single-item array containg the result value, or a struct of the form {'faultCode': int, 'faultString': string}.  This is useful when you need to make lots of small calls without lots of round trips. See [rTorrent-system_multicall](rTorrent-system_multicall) for syntax.
+Process an array of calls, and return an array of results.  Calls should be structs of the form `{'methodName': string, 'params': array}`. Each result will either be a single-item array containg the result value, or a struct of the form `{'faultCode': int, 'faultString': string}`.  This is useful when you need to make lots of small calls without lots of round trips. See [rTorrent-system_multicall](rTorrent-system_multicall) for syntax.
 
 **system.shutdown**
 
-Shut down the server.  Return code is always zero.
+Shut down the server. Return code is always zero.
 
 **Managing Torrents**
 
-The commands that act on a torrent are prefixed with 'd.'. They can be used separately (with the 'hash' as the parameter that distinguishes the specific torrent) or together by using d.multicall.
+The commands that act on a torrent are prefixed with `d.`. They can be used separately (with the `hash` as the parameter that distinguishes the specific torrent) or together by using `d.multicall`.
 
 **d.multicall**
 
-Process an array of calls, and return an array of results. This is specific for a torrent listing, where the following arguments can be used to acquire information. The first argument is the type of view (f.i. 'main', 'started','stopped','hashing','seeding') that you want to get returned. The arguments can be used on their own as well, with the 'hash' as the parameter to distinguish the torrents. Whenever in a multicall, the char '=' is added at the end.
+Process an array of calls, and return an array of results. This is specific for a torrent listing, where the following arguments can be used to acquire information. The first argument is the type of view (f.i. `main`, `started`, `stopped`, `hashing`, `seeding`) that you want to get returned. The arguments can be used on their own as well, with the 'hash' as the parameter to distinguish the torrents. Whenever in a multicall, the char `=` is added at the end.
 ```
 d.add_peer
 d.check_hash               Initiate a hash check
@@ -152,7 +151,7 @@ d.views.remove
 
 **Managing Files**
 
-The commands that act on a torrent are prefixed with 'f.'. They can be used separately (with the 'hash and file number' as the parameter that distinguishes the specific torrent) or together by using f.multicall.
+The commands that act on a torrent are prefixed with `f.`. They can be used separately (with the 'hash and file number' as the parameter that distinguishes the specific torrent) or together by using `f.multicall`.
 
 **f.multicall**
 
