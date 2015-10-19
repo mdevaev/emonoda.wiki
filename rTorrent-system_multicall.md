@@ -1,13 +1,13 @@
 ### Introduction
 The syntax for using system.multicall to speed up the query of multiple variables.  
-I grab this document from [gi-torrent wiki](https://code.google.com/p/gi-torrent).  
+I grabbed this document from [gi-torrent wiki](https://code.google.com/p/gi-torrent).  
 Copyright (c) Hans.Hasert@gmail.com
 
 
 ### Details
-The way to combine multiple queries is to use the system.multicall and specify which methods we want to call.
-The XML would look something like this :
-```
+The way to combine multiple queries is to use the `system.multicall` and specify which methods we want to call.
+The XML would look something like this:
+```xml
 <?xml version="1.0"?>
 <methodCall>
 <methodName />                                <-- "system.multicall"
@@ -60,9 +60,9 @@ The XML would look something like this :
 </methodCall>
 ```
 
-This will invoke multiple xmlrpc methods to be called, the response looks like this :
+This will invoke multiple xmlrpc methods to be called, the response looks like this:
 
-```
+```xml
 <?xml version="1.0" encoding="UTF-8"?>
 <methodResponse>
  <params>
