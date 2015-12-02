@@ -55,3 +55,6 @@ fetchers:
 | `emfetch` | Специфические параметры [emfetch](wiki/emfetch). |
 | `emfind` | Специфические параметры [emfind](wiki/emfind). |
 | `emload` | Специфические параметры [emload](wiki/emload). |
+
+### Настройка клиента ###
+TODO
