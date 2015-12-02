@@ -27,7 +27,7 @@ fetchers:  # Другая корневая секция
 ```yaml
 core:
     torrents_dir: /home/user/torrents
-    data_root_dir: /srv/storage/torrents
+    data_root_dir: /home/user/Downloads
     client: rtorrent
 
 fetchers:
