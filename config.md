@@ -21,7 +21,7 @@ fetchers:  # Другая корневая секция
     rutor.org:  # Подсекция
         timeout: 5  # Параметр
 ```
-Для обозначения таких вложенных параметров в этой документации часто будет использоваться такая запись: `core/client=rtorrent` и `fetchers/rutor.org/timeout=5`. Этот же синтаксис используется для передачи значения параметров для опции `-o/--set-options`: `--set-options core/client=rtorrent fetchers/rutor.org/timeout=5`.
+Для обозначения подобных вложенных параметров в этой документации часто будет использоваться такая запись: `core/client=rtorrent` или `fetchers/rutor.org/timeout=5`. Этот же синтаксис используется для передачи значения параметров для опции `-o/--set-options`: `--set-options core/client=rtorrent fetchers/rutor.org/timeout=5`.
 
 ***
 
