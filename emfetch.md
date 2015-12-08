@@ -10,10 +10,13 @@ fetchers:
     rutracker.org:
         login: xxx
         passwd: secretxxx
+
     nnm-club.me:
         login: yyy
         passwd: secretyyy
+
     rutor.org: {} # Анонимный трекер, указание логина и пароля не требуется.
+
     tr.anidub.com:
         login: zzz
         passwd: secretzzz
