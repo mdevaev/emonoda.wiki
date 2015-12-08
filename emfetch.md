@@ -95,7 +95,16 @@ fetchers:
 ***
 
 ### Параметры фетчеров ###
-Для того, чтобы активировать использование какого-либо трекера, вам нужно включить его плагин и, если потребуется, указать свой логин и пароль для сайта. Кроме того, плагины имеют ряд параметров, таких, как прокси и таймауты, которые вы можете настроить для каждого из трекеров индивидуально.
+Для того, чтобы активировать использование какого-либо трекера, вам нужно включить его плагин и, если потребуется, указать свой логин и пароль для сайта. Кроме того, плагины имеют ряд параметров, таких, как прокси и таймауты, которые вы можете настроить для каждого из трекеров индивидуально. Включение плагина осуществляется добавлением его в секцию `fetchers`, как было указано ранее. Параметры передаются внутри секции имени плагина, например `fetchers/rutracker.org/timeout=5.0`.
+
+
+        check_fingerprint: true # Check the site fingerprint
+        check_version: true # Check the fetcher version from GitHub
+        proxy_url: null # URL of HTTP/SOCKS4/SOCKS5 proxy
+        retries: 20 # The number of retries to handle tracker-specific HTTP errors
+        retries_sleep: 1.0 # Sleep interval between failed retries
+        timeout: 10.0 # Timeout for HTTP client
+        user_agent: Googlebot/2.1 # User-agent for site
 
 ### Опции ###
 | Опция | Аргумент | Дефолт | Назначение |
