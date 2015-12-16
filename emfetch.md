@@ -1,6 +1,10 @@
 ### Описание ###
 **emfetch** - команда для автоматического обновления раздач прямо с трекеров. Она умеет скачивать новые файлы в тот же каталог, где лежали прошлые раздачи, выводить список обновленных файлов, а так же отправлять об этом оповещения.
 
+| Emfetch в консоли |
+|-------------------|
+| <img src=https://raw.githubusercontent.com/wiki/mdevaev/emonoda/emfetch.png height=150> |
+
 ***
 
 ### Принцип работы ###
@@ -117,7 +121,14 @@ fetchers:
 **emfetch** умеет отсылать оповещения при обновлении торрентов. Оповещения настраиваются почти так же, как и трекеры - перечислением плагинов с настройками в секции `confetti`.
 
 #### Почта ####
-TODO
+
+| Пример письма |
+|---------------|
+| <img src=https://raw.githubusercontent.com/wiki/mdevaev/emonoda/email.png height=150> |
 
 #### Notify My Android ####
 http://www.notifymyandroid.com/
+
+| Нотификации на андроид |
+|------------------------|
+| <img src=https://raw.githubusercontent.com/wiki/mdevaev/emonoda/android.png height=150> |
