@@ -1,6 +1,6 @@
 ### Introduction
 Draft reference for XML-RPC commands for rTorrent.  
-I grabbed this document from [gi-torrent wiki](https://code.google.com/p/gi-torrent).  
+I picked up this document from [gi-torrent wiki](https://code.google.com/p/gi-torrent).  
 Copyright (c) Hans.Hasert@gmail.com
 
 ### Details
