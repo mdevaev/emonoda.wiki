@@ -1,6 +1,6 @@
 ### Introduction
 The syntax for using system.multicall to speed up the query of multiple variables.  
-I picked up this document from [gi-torrent wiki](https://code.google.com/p/gi-torrent).  
+I've picked up this document from [gi-torrent wiki](https://code.google.com/p/gi-torrent).  
 Copyright (c) Hans.Hasert@gmail.com
 
 
