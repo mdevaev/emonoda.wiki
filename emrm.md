@@ -27,7 +27,7 @@ $ emrm 252b8cb7144fa583de1a68a0298e1ee255b7c7ac
 Если торрент не загружен в клиент или хеш не найден, **emrm** не будет делать ничего, однако при указании опции `--verbose` напишет в stderr сообщение об ошибке:
 ```bash
 $ emrm -v 252b8cb7144fa583de1a68a0298e1ee255b7c7ac
-# I: Client rtorrent is ready        
+# I: Client rtorrent is ready
 # E: No such torrent: 252b8cb7144fa583de1a68a0298e1ee255b7c7ac
 ```
 Подробнее о том, как **emrm** и другие программы ищут торрент-файлы, смотрите на странице [config](config).
