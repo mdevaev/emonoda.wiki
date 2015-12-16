@@ -129,6 +129,6 @@ fetchers:
 #### Notify My Android ####
 http://www.notifymyandroid.com/
 
-| Нотификации на андроид |
+| Оповещения на андроиде |
 |------------------------|
 | <img src=https://raw.githubusercontent.com/wiki/mdevaev/emonoda/android.png height=150> |
