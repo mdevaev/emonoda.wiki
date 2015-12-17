@@ -37,8 +37,8 @@ confetti:
 * **`confetti/email/passwd=null`**
   * Пароль для авторизации на сервере.
 * **`confetti/email/timeout=10.0`**
-  * Сетевой таймаут.
+  * Сетевой таймаут в секундах.
 * **`confetti/email/retries=5`**
   * Количество попыток повторной отправки емейлов в случае ошибки сети или на сервере.
-* **`confetti/email/retries_sleep=1`**
+* **`confetti/email/retries_sleep=1.0`**
   * Пауза в секундах между попытками отправки емейлов.
