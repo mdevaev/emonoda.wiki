@@ -14,6 +14,8 @@ confetti:
         api_keys: hexkeyfromnotifymyandroid
 ```
 
+***
+
 ### Почта ###
 По умолчанию плагин настроен на отправку емейлов через локальный SMTP-релей без SSL на `root@localhost`. Другие параметры со значениями по умолчанию перечислены ниже:
 * **`confetti/email/subject='{source} report: you have {affected} new torrents ^_^'`**
