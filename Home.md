@@ -40,6 +40,6 @@ core:
 
 fetchres:
     rutracker.org:
-        user: pirate
-        passwd: yarr
+        user: логин-на-рутрекере
+        passwd: пароль
 ```
