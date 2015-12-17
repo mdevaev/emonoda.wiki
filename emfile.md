@@ -53,18 +53,14 @@
 ![WARNING](https://raw.githubusercontent.com/wiki/mdevaev/emonoda/warning.png) ![WARNING](https://raw.githubusercontent.com/wiki/mdevaev/emonoda/warning.png) ![WARNING](https://raw.githubusercontent.com/wiki/mdevaev/emonoda/warning.png)  
 Порядок указания опций вывода не влияет на порядок выведения полей. Иными словами, `--hash --path` выведет информацию в том же порядке, что и `--path --hash`. Когда-нибудь это будет исправлено. Наверное. В списке выше опции указаны в порядке их вывода (но документация могла немного устареть, так что лучше проверьте вывод с заголовками и сообщите мне о несоответствии ;-)). Будьте внимательны при разборе вывода скрипта в режиме `--without-headers`.
 * **`*`** Не все торрент-файлы имеют указанные поля метаданных, и если их нет, **emfile** выведет пустую строку.  
-* **`* *`** Эти поля выводятся для тех торрентов, которые были загружены в клиент. Кроме того, для использования этой возможности вы должны сконфигурировать клиент, используя файл `~/.config/emonoda.yaml` (за подробностями обратитесь на страницу [config](config)):
-```yaml
-core:
-    client: rtorrent
-```
+* **`* *`** Эти поля выводятся для тех торрентов, которые были загружены в клиент. Кроме того, для использования этой возможности вы должны [настроить](config) [интеграцию с клиентом](clients).
 * **`* * *`** Многие популярные трекеры не являются анонимными. В их адреса включается [пасскей](http://rutracker.org/forum/viewtopic.php?t=3396341), позволяющий идентифицировать вас. Публикация торрент-файла или magnet-ссылки с трекером **может вас деанонимизировать**. Кроме того, злоумышленник может использовать ваш пасскей для накрутки собственного рейтинга. Включайте трекеры в magnet-ссылку только тогда, когда вы точно уверены, что это вам не навредит.
 
 ***
 
 ### Примеры использования ###
 Просмотреть все данные о торренте:
-```
+```bash
 $ emfile archlinux-2013.10.01-dual.iso.torrent
 Path:           archlinux-2013.10.01-dual.iso.torrent
 Name:           archlinux-2013.10.01-dual.iso
@@ -80,7 +76,7 @@ Provides:       archlinux-2013.10.01-dual.iso
 ```
 
 Только выбранные поля для нескольких торрентов:
-```
+```bash
 $ emfile torrents/archlinux-2013.0* --name --hash --comment
 name: archlinux-2013.05.01-dual.iso
 hash: c334d4bc0486692fca78c663015864950a2c21f0
@@ -92,7 +88,7 @@ comment: Arch Linux 2013.09.01 (www.archlinux.org)
 ```
 
 Хеши торрентов, без заголовков полей:
-```
+```bash
 $ emfile --hash --without-headers torrents/archlinux-2013.0*
 c334d4bc0486692fca78c663015864950a2c21f0
 
@@ -100,7 +96,7 @@ c334d4bc0486692fca78c663015864950a2c21f0
 ```
 
 Сделать magnet-ссылки с дополнительными полями:
-```
+```bash
 $ emfile --make-magnet --magnet-fields name trackers -- torrents/archlinux-2013.0*
 make-magnet: magnet:?dn=archlinux-2013.05.01-dual.iso&tr=http%3A%2F%2Ftracker.archlinux.org%3A6969%2Fannounce&xt=urn%3Abtih%3AYM2NJPAEQZUS7STYYZRQCWDESUFCYIPQ
 
