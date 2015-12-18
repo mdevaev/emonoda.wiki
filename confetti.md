@@ -47,8 +47,8 @@ confetti:
 
 ***
 
-### Push-нотификации на Android ###
-Включается плагином `nma`. Для отправки уведомлений используется сервис [Notify My Android](http://www.notifymyandroid.com). Вам нужно установить на телефон или планшет специальное [приложение](https://play.google.com/store/apps/details?id=com.usk.app.notifymyandroid) и получить ключ для API. По этому ключу отправляется уведомление на ваш телефон. Плагину требуется указать как минимум один ключ.
+### Push-нотификации на Android через NMA ###
+Включаются плагином `nma`. Для отправки уведомлений используется сервис [Notify My Android](http://www.notifymyandroid.com). Вам нужно установить на телефон или планшет специальное [приложение](https://play.google.com/store/apps/details?id=com.usk.app.notifymyandroid) и получить ключ для API. По этому ключу отправляется уведомление на ваш телефон. Плагину требуется указать как минимум один ключ.
 * **`confetti/nma/api_keys=[CHANGE_ME]`**
   * Ключ для отправки уведомлений, один или несколько.
 * **`confetti/nma/proxy_url=null`**
