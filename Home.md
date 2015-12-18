@@ -21,7 +21,7 @@
 ##### Локальная установка из PyPI ####
 Вы можете поставить **emonoda** в свой домашний каталог из [PyPI](https://pypi.python.org/pypi/emonoda), при этом программы будут доступны в `~/.local/bin`, например - `~/.local/bin/emupdate`. Для установки введите:
 ```
-$ pip install --user --upgrade emonoda
+$ pip3 install --user --upgrade emonoda
 ```
 
 ##### Пакет для Arch Linux ####
