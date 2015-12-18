@@ -11,7 +11,7 @@
   * [emrm](emrm) - удаление торрента из клиента
   * [emfind](emfind) - запросы к клиенту для обслуживания коллекции
 * Спецкостыли для разных клиентов
-  * [emhook-manage-trackers](emhook-manage-trackers) - Групповое управление трекерами в rTorrent
+  * [emhook-manage-trackers](emhook-manage-trackers) - групповое управление трекерами в rTorrent
 
 ***
 
