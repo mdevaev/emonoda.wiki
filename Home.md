@@ -38,7 +38,7 @@ core:
     client: rtorrent
     torrents_dir: /путь/к/торрент-файлам
 
-fetchres:
+fetchers:
     rutracker.org:
         user: логин-на-рутрекере
         passwd: пароль
