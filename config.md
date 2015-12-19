@@ -57,5 +57,6 @@ fetchers:
 | `fetchers` | Список трекеров с логинами и паролями, использующийся в [emupdate](emupdate), чтобы обновлять торренты. Подробнее смотрите на странице [fetchers](fetchers). |
 | `confetti` | Список плагинов для отправки оповещений о результатах работы [emupdate](emupdate) (например, по почте). |
 | `emupdate` | Специфические параметры [emupdate](emupdate). |
+| `emfile` | Специфические параметры [emfile](emfile). |
 | `emfind` | Специфические параметры [emfind](emfind). |
 | `emload` | Специфические параметры [emload](emload). |
