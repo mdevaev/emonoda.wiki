@@ -9,7 +9,7 @@ $ python -m emonoda.apps.hooks.rtorrent.manage_trackers --help
 ###emonoda.apps.hooks.rtorrent.manage_trackers###
 Это костылик для группового управления трекерами в rTorrent. Он позволяет включать и отключать трекеры одновременно для всех раздач. Он подключается к клиенту, выгружает список раздач, а затем производит над их трекерами необходимые операции. Был написан, чтобы отключить использование ретрекеров, которых часто нет в локальных сетях, а rTorrent ругается на то, что не может зарезольвить их хостнеймы или получить из них данные.
 
-####Опции####
+#####Опции#####
 * **`--enable <s1 ...>`**
   * Если что-то из указанных подстрок входит в имя трекера на раздаче - включить этот трекер.
 * **`--disable <s1 ...>`**
@@ -19,7 +19,7 @@ $ python -m emonoda.apps.hooks.rtorrent.manage_trackers --help
 * **`--client-url <url>`**
   * URL для подключения к XMLRPC клиента, по умолчанию - `http://localhost/RPC2`.
 
-####Примеры использования####
+#####Примеры использования#####
 Включить трекеры на домене `rutracker.org` и отключить остальное.
 ```
 $ python -m emonoda.apps.hooks.rtorrent.manage_trackers --enable rutracker.org --disable rutracker.net retracker.local
@@ -31,7 +31,7 @@ $ python -m emonoda.apps.hooks.rtorrent.manage_trackers --enable rutracker.org -
 ###emonoda.apps.hooks.rtorrent.collectd_stat###
 Это специальный скрипт для [Collectd](https://collectd.org), собирающий статистику с rTorrent. Он использует [текстовый протокол](https://collectd.org/wiki/index.php/Plain_text_protocol) для сброса этой информации в плагин [Exec](https://collectd.org/wiki/index.php/Plugin:Exec). По умолчанию считываются только метрики загрузки и отдачи, лимиты на скорость, а так же объем скачанных и отданных данных. Названия метрик говорят сами за себя.
 
-####Опции####
+#####Опции#####
 * **`-t, --timeout <number>`**
   * Таймаут на все сетевые операции, по умолчанию - `5` секунд.
 * **`--client-url <url>`**
@@ -41,7 +41,7 @@ $ python -m emonoda.apps.hooks.rtorrent.manage_trackers --enable rutracker.org -
 * **`--with-summary`**
   * Добавляет метрики с общим количеством торрентов, с активной отдачей, загрузкой и с ошибками.
 
-###Примеры использования###
+#####Примеры использования#####
 Для включения плагина пропишите в `/etc/collectd.conf` что-то типа этого:
 ```
 LoadPLugin exec
