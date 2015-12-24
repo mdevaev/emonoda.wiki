@@ -24,7 +24,7 @@ $ python -m emonoda.apps.hooks.rtorrent.manage_trackers --help
 ####Примеры использования####
 Включить трекеры на домене `rutracker.org` и отключить остальное.
 ```
-$ emhook-manage-trackers --enable rutracker.org --disable rutracker.net retracker.local
+$ python -m emonoda.apps.hooks.rtorrent.manage_trackers --enable rutracker.org --disable rutracker.net retracker.local
 ```
 
 ***
