@@ -6,7 +6,7 @@ $ emload revolution_os.torrent --link-to /srv/collection/Фильмы/Докум
 ```
 В этом случае **emload** выполнит следующие действия:
 В этом случае **emload** выполнит следующие действия:
-1. Создаст подкаталог в [параметр](config) `core/data_root_dir`, содержащий в названии имя торрент-файла. Если параметр равен `/srv/torrents`, то будет создан такой каталог: `/srv/storage/torrent/r/revolution_os.torrent.data`.
-2. Зная, что торрент предоставляет файл `Revolution OS.mkv`, создаст каталог `/srv/collection/Фильмы/Документальные/Революционная ОС` и разместит в нем ссылку `Revolution OS.mkv`, указывающую на `/srv/storage/torrent/r/revolution_os.torrent.data/Revolution OS.mkv`.
-3. Добавит в клиент торрент с указанием каталога для скачки, созданного в первом пункте.
-3. Назначит на торрент [метку](clients#rtorrent) `documentary`.
+  1. Создаст подкаталог в [параметр](config) `core/data_root_dir`, содержащий в названии имя торрент-файла. Если параметр равен `/srv/torrents`, то будет создан такой каталог: `/srv/storage/torrent/r/revolution_os.torrent.data`.
+  2. Зная, что торрент предоставляет файл `Revolution OS.mkv`, создаст каталог `/srv/collection/Фильмы/Документальные/Революционная ОС` и разместит в нем ссылку `Revolution OS.mkv`, указывающую на `/srv/storage/torrent/r/revolution_os.torrent.data/Revolution OS.mkv`.
+  3. Добавит в клиент торрент с указанием каталога для скачки, созданного в первом пункте.
+  4. Назначит на торрент [метку](clients#rtorrent) `documentary`.
