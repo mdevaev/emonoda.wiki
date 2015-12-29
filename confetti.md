@@ -52,7 +52,7 @@ confetti:
 * **`confetti/nma/api_keys=[CHANGE_ME]`**
   * Ключ для отправки уведомлений, один или несколько.
 * **`confetti/nma/proxy_url=null`**
-  Прокси до сервиса. Поддерживаются HTTP(S)-прокси и SOCKS4/5. Этот параметр можно использовать так: `fetchers/rutracker.org/proxy_url=socks5://localhost:5000` (вместе с [SOCKS-проксированием по SSH](https://ru.wikibooks.org/wiki/SSH_%D1%82%D1%83%D0%BD%D0%BD%D0%B5%D0%BB%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5)). Формат - `scheme://username:passwd@host:port`. Вместо `scheme` нужно указать `socks4`, `socks5`, `http` или `https`.
+  Прокси до сервиса. Поддерживаются HTTP(S)-прокси и SOCKS4/5. Этот параметр можно использовать так: `trackers/rutracker.org/proxy_url=socks5://localhost:5000` (вместе с [SOCKS-проксированием по SSH](https://ru.wikibooks.org/wiki/SSH_%D1%82%D1%83%D0%BD%D0%BD%D0%B5%D0%BB%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5)). Формат - `scheme://username:passwd@host:port`. Вместо `scheme` нужно указать `socks4`, `socks5`, `http` или `https`.
 * **`confetti/nma/timeout=10.0`**
   * Сетевой таймаут в секундах.
 * **`confetti/nma/retries=5`**
