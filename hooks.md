@@ -4,7 +4,6 @@ $ python -m emonoda.apps.hooks.rtorrent.manage_trackers --help
 ```
 
 ***
-***
 
 ###emonoda.apps.hooks.rtorrent.manage_trackers###
 Это костылик для группового управления трекерами в rTorrent. Он позволяет включать и отключать трекеры одновременно для всех раздач. Он подключается к клиенту, выгружает список раздач, а затем производит над их трекерами необходимые операции. Был написан, чтобы отключить использование ретрекеров, которых часто нет в локальных сетях, а rTorrent ругается на то, что не может зарезольвить их хостнеймы или получить из них данные.
@@ -25,7 +24,6 @@ $ python -m emonoda.apps.hooks.rtorrent.manage_trackers --help
 $ python -m emonoda.apps.hooks.rtorrent.manage_trackers --enable rutracker.org --disable rutracker.net retracker.local
 ```
 
-***
 ***
 
 ###emonoda.apps.hooks.rtorrent.collectd_stat###
