@@ -39,7 +39,7 @@ trackers:
         user: yourlogin
         passwd: 12345
 
-    nnm-club.me:
+    nnmclub.to:
         user: yourlogin
         passwd: 12345
 
