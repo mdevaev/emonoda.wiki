@@ -1,5 +1,5 @@
 ### Настройка оповещений ###
-При обновлении торрентов **emupdate** умеет посылать оповещения. Для включения этой возможности вам нужно [настроить](config) соответствующие плагины в секции `confetti`. Ниже приведен пример для уведомлений по почте (через [внешний почтовый сервер](https://yandex.ru/support/mail/mail-clients.xml)) и с помощью [push-нотификаций на андроид](http://www.notifymyandroid.com/):
+При обновлении торрентов **emupdate** умеет посылать оповещения. Для включения этой возможности вам нужно [настроить](config) соответствующие плагины в секции `confetti`. Ниже приведен пример для уведомлений по почте (через [внешний почтовый сервер](https://yandex.ru/support/mail/mail-clients.xml)), с помощью [push-нотификаций на андроид](http://www.notifymyandroid.com/), а так же через [Pushover](https://pushover.net/):
 ```yaml
 confetti:
     email:
@@ -58,4 +58,24 @@ confetti:
 * **`confetti/nma/retries=5`**
   * Количество попыток повторной отправки оповещений в случае ошибки сети или сервера.
 * **`confetti/nma/retries_sleep=1.0`**
+  * Пауза в секундах между попытками отправки оповещений.
+
+***
+
+### Push-нотификации на iPhone/Android через Pushover ###
+Включаются плагином `pushover`. Для отправки уведомлений используется [одноименный сервис](https://pushover.net/). Вам нужно установить на телефон или планшет специальное приложение ([iPhone](https://itunes.apple.com/ru/app/pushover-notifications/id506088175), [Android](https://play.google.com/store/apps/details?id=net.superblock.pushover)), зарегистрировать Emonoda (по терминологии пушовера "приложение") [тут](https://pushover.net/apps/build), получить ключ для него и для юзера (на главной странице). По этим ключам отправляются уведомления на ваше устройство.
+Плагину требуется указать как минимум один ключ.
+* **`confetti/pushover/api_key=CHANGE_ME`**
+  * Ключ приложения.
+* **`confetti/pushover/user_key=CHANGE_ME`**
+  * Ключ пользователя.
+* **`confetti/pushover/devices=[]`**
+  * Список устройств пользователя, на которые нужно отправить оповещение. Пустой список - все устройства.
+* **`confetti/pushover/proxy_url=null`**
+  Прокси до сервиса. Поддерживаются HTTP(S)-прокси и SOCKS4/5. Этот параметр можно использовать так: `trackers/rutracker.org/proxy_url=socks5://localhost:5000` (вместе с [SOCKS-проксированием по SSH](https://ru.wikibooks.org/wiki/SSH_%D1%82%D1%83%D0%BD%D0%BD%D0%B5%D0%BB%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5)). Формат - `scheme://username:passwd@host:port`. Вместо `scheme` нужно указать `socks4`, `socks5`, `http` или `https`.
+* **`confetti/pushover/timeout=10.0`**
+  * Сетевой таймаут в секундах.
+* **`confetti/pushover/retries=5`**
+  * Количество попыток повторной отправки оповещений в случае ошибки сети или сервера.
+* **`confetti/pushover/retries_sleep=1.0`**
   * Пауза в секундах между попытками отправки оповещений.
