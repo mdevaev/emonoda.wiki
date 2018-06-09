@@ -1,5 +1,5 @@
 ### Настройка оповещений ###
-При обновлении торрентов **emupdate** умеет посылать оповещения. Для включения этой возможности вам нужно [настроить](config) соответствующие плагины в секции `confetti`. Ниже приведен пример для уведомлений по почте (через [внешний почтовый сервер](https://yandex.ru/support/mail/mail-clients.xml)), с помощью [push-нотификаций на андроид](http://www.notifymyandroid.com/), а так же через [Pushover](https://pushover.net/):
+При обновлении торрентов **emupdate** умеет посылать оповещения. Для включения этой возможности вам нужно [настроить](config) соответствующие плагины в секции `confetti`. Ниже приведен пример для уведомлений по почте (через [внешний почтовый сервер](https://yandex.ru/support/mail/mail-clients.xml)), а также через [Pushover](https://pushover.net/):
 ```yaml
 confetti:
     email:
@@ -9,9 +9,6 @@ confetti:
         user: emonodaserver
         passwd: secretword
         sender: emonodaserver@yandex.ru
-
-    nma:
-        api_keys: hexkeyfromnotifymyandroid
 ```
 
 ***
@@ -34,9 +31,9 @@ confetti:
   * Порт подключения серверу. Значение по умолчанию определяется автоматически в зависимости от параметра `confetti/email/ssl`. Используется `25` порт для незащищенного соединения и `465` для SSL.
 * **`confetti/email/ssl=false`**
   * Использовать ли SSL для SMTP. Так же влияет на номер порта по умолчанию.
-* **`confetti/email/user=null`**
+* **`confetti/email/user=""`**
   * Имя пользователя для авторизации на сервере.
-* **`confetti/email/passwd=null`**
+* **`confetti/email/passwd=""`**
   * Пароль для авторизации на сервере.
 * **`confetti/email/timeout=10.0`**
   * Сетевой таймаут в секундах.
@@ -44,21 +41,6 @@ confetti:
   * Количество попыток повторной отправки емейлов в случае ошибки сети или сервера.
 * **`confetti/email/retries_sleep=1.0`**
   * Пауза в секундах между попытками отправки емейлов.
-
-***
-
-### Push-нотификации на Android через NMA ###
-Включаются плагином `nma`. Для отправки уведомлений используется сервис [Notify My Android](http://www.notifymyandroid.com). Вам нужно установить на телефон или планшет специальное [приложение](https://play.google.com/store/apps/details?id=com.usk.app.notifymyandroid) и получить ключ для API. По этому ключу отправляется уведомление на ваш телефон. Плагину требуется указать как минимум один ключ.
-* **`confetti/nma/api_keys=[CHANGE_ME]`**
-  * Ключ для отправки уведомлений, один или несколько.
-* **`confetti/nma/proxy_url=null`**
-  Прокси до сервиса. Поддерживаются HTTP(S)-прокси и SOCKS4/5. Этот параметр можно использовать так: `trackers/rutracker.org/proxy_url=socks5://localhost:5000` (вместе с [SOCKS-проксированием по SSH](https://ru.wikibooks.org/wiki/SSH_%D1%82%D1%83%D0%BD%D0%BD%D0%B5%D0%BB%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5)). Формат - `scheme://username:passwd@host:port`. Вместо `scheme` нужно указать `socks4`, `socks5`, `http` или `https`.
-* **`confetti/nma/timeout=10.0`**
-  * Сетевой таймаут в секундах.
-* **`confetti/nma/retries=5`**
-  * Количество попыток повторной отправки оповещений в случае ошибки сети или сервера.
-* **`confetti/nma/retries_sleep=1.0`**
-  * Пауза в секундах между попытками отправки оповещений.
 
 ***
 
@@ -71,7 +53,7 @@ confetti:
   * Ключ пользователя.
 * **`confetti/pushover/devices=[]`**
   * Список устройств пользователя, на которые нужно отправить оповещение. Пустой список - все устройства.
-* **`confetti/pushover/proxy_url=null`**
+* **`confetti/pushover/proxy_url=""`**
   Прокси до сервиса. Поддерживаются HTTP(S)-прокси и SOCKS4/5. Этот параметр можно использовать так: `trackers/rutracker.org/proxy_url=socks5://localhost:5000` (вместе с [SOCKS-проксированием по SSH](https://ru.wikibooks.org/wiki/SSH_%D1%82%D1%83%D0%BD%D0%BD%D0%B5%D0%BB%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5)). Формат - `scheme://username:passwd@host:port`. Вместо `scheme` нужно указать `socks4`, `socks5`, `http` или `https`.
 * **`confetti/pushover/timeout=10.0`**
   * Сетевой таймаут в секундах.
@@ -79,7 +61,6 @@ confetti:
   * Количество попыток повторной отправки оповещений в случае ошибки сети или сервера.
 * **`confetti/pushover/retries_sleep=1.0`**
   * Пауза в секундах между попытками отправки оповещений.
-
 
 ***
 

@@ -58,7 +58,7 @@ trackers:
 Общие параметры и способ настройки описаны на странице [config](config), здесь же приведены специфические параметры программы.
 * **`emupdate/name_filter='*.torrent'`**
   * Шаблон, которому должны соответствовать файлы из каталога `core/torrents_dir`. Переопределяется опцией `--name-filter`.
-* **`emupdate/backup_dir=null`**
+* **`emupdate/backup_dir=""`**
   * Каталог для бекапов старых торрент-файлов. В конце имени сохраненного файла дописывается время его помещения в бекап (либо что-то, что вы можете настроить параметром `emupdate/backup_suffix`.
 * **`emupdate/backup_suffix=.%Y.%m.%d-%H:%M:%S.bak`**
   * К имени забекапленного торрента дописывается этот суффикс. Например, если торрент назывался `archlinux.torrent`, то имя бекапа с суффиксом по умолчанию будет выглядеть так: `archlinux.torrent.2015.10.21-22:46:26.bak`. Список доступных форматтеров смотрите [тут](http://docs.python.org/3/library/datetime.html#strftime-strptime-behavior).
@@ -112,6 +112,6 @@ trackers:
 
 **emupdate** умеет отсылать оповещения при обновлении торрентов. Оповещения настраиваются почти так же, как и трекеры - перечислением плагинов с настройками в секции `confetti`. Они полезны в случае, когда вы хотите поставить **emupdate** в крон и получать новости, например, на почту. Следует отметить, что собственные оповещения программы - не замена логам. Информация о сбоях присылаться не будет, и при использовании в кроне настоятельно рекомендуется перенаправлять `stdout` и `stderr` от **emupdate** в файл. О том, как настроить оповещения об обновленных раздачах, читайте на странице [confetti](confetti).
 
-| Пример письма | Оповещения на андроиде |
-|---------------|------------------------|
-| [<img src=https://raw.githubusercontent.com/wiki/mdevaev/emonoda/emupdate_email.png height=150>](https://raw.githubusercontent.com/wiki/mdevaev/emonoda/emupdate_email.png) | [<img src=https://raw.githubusercontent.com/wiki/mdevaev/emonoda/emupdate_android.png height=150>](https://raw.githubusercontent.com/wiki/mdevaev/emonoda/emupdate_android.png) |
+| Пример письма |
+|---------------|
+| [<img src=https://raw.githubusercontent.com/wiki/mdevaev/emonoda/emupdate_email.png height=150>](https://raw.githubusercontent.com/wiki/mdevaev/emonoda/emupdate_email.png) |
